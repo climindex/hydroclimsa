@@ -943,11 +943,16 @@ Figure 34: Observed total potential evapotranspiration (last 30 days) for 29 Jan
 
 [RETURN TO TOP](https://github.com/climindex/hydroclimsa/blob/main/App_user_guide/Weather_Risk_app_user_guide.md#weather-risk-app-user-guide)
 
-This category features one index that describes the occurrence of damaging winds, with both observed and forecast data to help users manage wind-related agricultural risks. This index is still under construction and will be added to the platform in a future update.
+This category features two indices that describe daily average and maximum wind speed, with both observed and forecast data to help users manage wind-related agricultural risks. These indices are still under construction and will be added to the platform in a future update.
 
-The index included is:
+The indices included are:
 
-### Damaging Winds
+### Daily average wind speed
+
+This index is still under development.
+
+
+### Daily maximum wind speed
 
 This index is still under development.
 
